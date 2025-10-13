@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import axios from 'axios';
-import { ChartDefinition } from './types/Chart';
+import { ChartDefinition } from './interfaces/Chart';
 import Chart from './Chart';
 import './App.css'
 function App() {

@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import * as d3 from 'd3';
-import { ChartPoint, MultiPoint, Props, SinglePoint } from './types/Chart';
+import { MultiPoint, Props, SinglePoint } from './interfaces/Chart';
 
 const Chart: React.FC<Props> = ({ data }) => {
   const svgRef = useRef<SVGSVGElement | null>(null);
